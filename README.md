@@ -32,7 +32,7 @@ I'm a passionate software developer and I develop applications that delight user
 <table>
   <tr>
     <td><img src="https://github-readme-stats.vercel.app/api?username=shaurya9524&show_icons=true&theme=tokyonight&card_width=380&hide_border=true" /></td>
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaurya9524&theme=tokyonight&card_width=380&langs_count=3&hide_border=true" /></td>
+    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaurya9524&theme=tokyonight&card_width=380&langs_count=4&hide_border=true" /></td>
   </tr>
   <tr>
     <td colspan="2" align="center">
