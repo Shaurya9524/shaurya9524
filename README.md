@@ -20,19 +20,20 @@ I'm a passionate software developer and I develop applications that delight user
 ## 🚀 Featured Projects
 <table border="0" cellspacing="0" cellpadding="4">
   <tr>
-    <td><a href="https://github.com/shaurya9524/pingify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaurya9524&repo=pingify&theme=tokyonight&hide_border=true" /></a></td>
-    <td><a href="https://github.com/shaurya9524/crossroads"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaurya9524&repo=crossroads&theme=tokyonight&hide_border=true" /></a></td>
+    <td><a href="https://github.com/shaurya9524/vsession"><img src="https://github-stats-extended.vercel.app/api/pin/?username=shaurya9524&repo=vsession&theme=tokyonight&hide_border=true" /></a></td>
+    <td><a href="https://github.com/shaurya9524/pingify"><img src="https://github-stats-extended.vercel.app/api/pin/?username=shaurya9524&repo=pingify&theme=tokyonight&hide_border=true" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/shaurya9524/discord-transcripts"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaurya9524&repo=discord-transcripts&theme=tokyonight&hide_border=true" /></a></td>
+    <td><a href="https://github.com/shaurya9524/discord-transcripts"><img src="https://github-stats-extended.vercel.app/api/pin/?username=shaurya9524&repo=discord-transcripts&theme=tokyonight&hide_border=true" /></a></td>
+    <td><a href="https://github.com/shaurya9524/crossroads"><img src="https://github-stats-extended.vercel.app/api/pin/?username=shaurya9524&repo=crossroads&theme=tokyonight&hide_border=true" /></a></td>
   </tr>
 </table>
 
 ## 📊 Stats
 <table>
   <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=shaurya9524&show_icons=true&theme=tokyonight&card_width=380&hide_border=true" /></td>
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaurya9524&theme=tokyonight&card_width=380&langs_count=4&hide_border=true" /></td>
+    <td><img src="https://github-stats-extended.vercel.app/api?username=shaurya9524&show_icons=true&theme=tokyonight&card_width=380&hide_border=true" /></td>
+    <td><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shaurya9524&theme=tokyonight&card_width=380&langs_count=4&hide_border=true" /></td>
   </tr>
   <tr>
     <td colspan="2" align="center">
